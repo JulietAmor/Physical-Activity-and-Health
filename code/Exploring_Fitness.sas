@@ -43,8 +43,8 @@ run;
 data work.Kaggle_Fitness_wd;
    set Kaggle_Fitness;
    day_of_week=weekday(date);
-   if day_of_week in (1 2 3 4) then weekend=0;
-   else weekend=1;
+   if day_of_week in (1 7) then weekend=1;
+   else weekend=0;
 run;
 
 proc glm data=work.Kaggle_Fitness_wd;
